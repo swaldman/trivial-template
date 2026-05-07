@@ -1,0 +1,14 @@
+mill-version: 1.1.6
+mill-jvm-version: 21
+extends: [ScalaModule, PublishModule]
+scalaVersion: 3.3.7
+publishVersion: 0.0.1-SNAPSHOT
+artifactName: trivial-template
+pomSettings:
+  description: A really trivial, no-frills text templating format
+  organization: com.mchange
+  url: https://github.com/swaldman/trivial-template
+  licenses: [Apache-2.0]
+  versionControl: https://github.com/swaldman/trivial-template
+  developers: [{name: Steve Waldman, email: swaldman@mchange.com}]
+
